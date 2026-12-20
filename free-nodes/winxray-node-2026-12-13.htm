@@ -265,12 +265,13 @@ ShadowRocket是一款深受技术用户青睐的多协议支持科学上网工�
 <div class="clearfix"></div>
 <div class="col-md-12 mt-5">
         <p>上一个：<a href="/free-nodes/2026-12-12-node-share.htm">「12月12日」最高速度19.3M/S，2026年XRay每天更新免费节点订阅链接</a></p>
+        <p>下一个：<a href="/free-nodes/2026-12-14-free-subscribe-node.htm">「12月14日」最高速度22.9M/S，2026年XRay每天更新免费节点订阅链接</a></p>
     </div>
 <h4>FAQ</h4>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>Trojan-Go 的多路复用（mux）如何开启？</h5></div>
+    <div class="panel-heading"><h5>Netch 的 TUN 模式与 SOCKS 模式有何差异？</h5></div>
     <div class="panel-body">
-        Trojan-Go 在配置文件中通过启用 mux 参数即可实现多路复用。此功能允许多个连接共享同一隧道，减少握手延迟并提升整体传输效率，尤其在移动网络中表现出色。<hr />    </div>
+        TUN 模式通过虚拟网卡拦截所有流量，更接近系统级代理；SOCKS 模式则仅作用于指定应用。TUN 模式更适合全局代理需求，而 SOCKS 模式轻量快捷，适用于游戏或单软件加速。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>WinXray 可以自定义规则吗？</h5></div>
@@ -278,9 +279,9 @@ ShadowRocket是一款深受技术用户青睐的多协议支持科学上网工�
         可以。WinXray 支持编辑路由规则文件，用户可设置域名白名单或黑名单，实现分流策略。例如国内流量直连、国外流量走代理，从而提高网络访问效率。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>Netch 的 TUN 模式与 SOCKS 模式有何差异？</h5></div>
+    <div class="panel-heading"><h5>Hiddify Next 如何设置用户带宽与流量配额？</h5></div>
     <div class="panel-body">
-        TUN 模式通过虚拟网卡拦截所有流量，更接近系统级代理；SOCKS 模式则仅作用于指定应用。TUN 模式更适合全局代理需求，而 SOCKS 模式轻量快捷，适用于游戏或单软件加速。<hr />    </div>
+        管理员可为每个用户单独设置带宽和流量上限。超出限制时，可自动降速或阻止访问，确保服务器资源合理分配，避免单用户占用过多带宽，提高整体网络公平性和效率。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>Hysteria2 多路复用如何提升短连接性能？</h5></div>
@@ -288,14 +289,9 @@ ShadowRocket是一款深受技术用户青睐的多协议支持科学上网工�
         多路复用允许多个短连接共享同一通道，减少握手延迟和资源消耗。适合高频短连接场景，如游戏和即时通讯，可提高吞吐量和连接稳定性，优化整体网络体验。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>QuantumultX 的广告屏蔽原理是什么？</h5></div>
+    <div class="panel-heading"><h5>SSR 的协议和混淆组合如何选择？</h5></div>
     <div class="panel-body">
-        QuantumultX 使用分流规则与脚本结合的方式实现广告屏蔽。通过重写 HTTP 请求和阻止特定域名，它能有效去除 App 内广告或网页弹窗，提升浏览体验。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>Mellow TUN 模式对游戏流量有何作用？</h5></div>
-    <div class="panel-body">
-        TUN 模式拦截系统 IP 层流量，实现全局代理。游戏流量通过低延迟节点传输，减少丢包和延迟，提高游戏体验的流畅性和网络稳定性。<hr />    </div>
+        根据网络封锁情况选择合适协议和混淆组合，例如 tls1.2_ticket_auth 模拟 HTTPS 流量。选择最佳组合可提高抗封锁能力和稳定性，保证节点长期可用。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>Clash 的节点健康检测如何工作？</h5></div>
@@ -303,19 +299,24 @@ ShadowRocket是一款深受技术用户青睐的多协议支持科学上网工�
         Clash 会定期对每个节点进行延迟和丢包率测试，并根据结果标记节点健康状态。结合策略组，可以自动切换到最优节点，避免访问高延迟或失效节点，提高整体网络稳定性和效率。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>SSR 的协议和混淆组合如何选择？</h5></div>
+    <div class="panel-heading"><h5>Mellow TUN 模式对游戏流量有何作用？</h5></div>
     <div class="panel-body">
-        根据网络封锁情况选择合适协议和混淆组合，例如 tls1.2_ticket_auth 模拟 HTTPS 流量。选择最佳组合可提高抗封锁能力和稳定性，保证节点长期可用。<hr />    </div>
+        TUN 模式拦截系统 IP 层流量，实现全局代理。游戏流量通过低延迟节点传输，减少丢包和延迟，提高游戏体验的流畅性和网络稳定性。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>Trojan-Go 的多路复用（mux）如何开启？</h5></div>
+    <div class="panel-body">
+        Trojan-Go 在配置文件中通过启用 mux 参数即可实现多路复用。此功能允许多个连接共享同一隧道，减少握手延迟并提升整体传输效率，尤其在移动网络中表现出色。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>QuantumultX 的广告屏蔽原理是什么？</h5></div>
+    <div class="panel-body">
+        QuantumultX 使用分流规则与脚本结合的方式实现广告屏蔽。通过重写 HTTP 请求和阻止特定域名，它能有效去除 App 内广告或网页弹窗，提升浏览体验。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>Clash.Meta 与原版 Clash 有何不同？</h5></div>
     <div class="panel-body">
-        Clash.Meta 是社区优化版本，支持更多传输协议，如 Hysteria、TUIC、Reality 等。它还增强了 DNS 处理逻辑和脚本分流能力，适合追求极致速度和灵活规则配置的高级用户。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>Hiddify Next 如何设置用户带宽与流量配额？</h5></div>
-    <div class="panel-body">
-        管理员可为每个用户单独设置带宽和流量上限。超出限制时，可自动降速或阻止访问，确保服务器资源合理分配，避免单用户占用过多带宽，提高整体网络公平性和效率。    </div>
+        Clash.Meta 是社区优化版本，支持更多传输协议，如 Hysteria、TUIC、Reality 等。它还增强了 DNS 处理逻辑和脚本分流能力，适合追求极致速度和灵活规则配置的高级用户。    </div>
 </div>
 <div class="panel panel-default mt-5">
     <div class="panel-heading">
@@ -363,16 +364,16 @@ ShadowRocket是一款深受技术用户青睐的多协议支持科学上网工�
     </div>
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
+                        <li class="py-2"><a href="/free-nodes/winxray-node-2026-11-29.htm" title="「11月29日」最高速度18.6M/S，2026年XRay每天更新免费节点订阅链接">「11月29日」最高速度18.6M/S，2026年XRay每天更新免费节点订阅链接</a><hr /></li>
                         <li class="py-2"><a href="/free-nodes/winxray-github-2026-11-15.htm" title="「11月15日」最高速度20.5M/S，2026年XRay每天更新免费节点订阅链接">「11月15日」最高速度20.5M/S，2026年XRay每天更新免费节点订阅链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-8-winxray-github.htm" title="「11月8日」最高速度20.3M/S，2026年XRay每天更新免费节点订阅链接">「11月8日」最高速度20.3M/S，2026年XRay每天更新免费节点订阅链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/free-high-speed-nodes-2026-11-11.htm" title="「11月11日」最高速度23M/S，2026年XRay每天更新免费节点订阅链接">「11月11日」最高速度23M/S，2026年XRay每天更新免费节点订阅链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-22-free-node-subscribe.htm" title="「11月22日」最高速度21.6M/S，2026年XRay每天更新免费节点订阅链接">「11月22日」最高速度21.6M/S，2026年XRay每天更新免费节点订阅链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-14-winxray-windows.htm" title="「11月14日」最高速度18.2M/S，2026年XRay每天更新免费节点订阅链接">「11月14日」最高速度18.2M/S，2026年XRay每天更新免费节点订阅链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-12-6-winxray-github.htm" title="「12月6日」最高速度22M/S，2026年XRay每天更新免费节点订阅链接">「12月6日」最高速度22M/S，2026年XRay每天更新免费节点订阅链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-6-latest-winxray-node.htm" title="「11月6日」最高速度23M/S，2025年XRay每天更新免费节点订阅链接">「11月6日」最高速度23M/S，2025年XRay每天更新免费节点订阅链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/winxray-node-2026-12-9.htm" title="「12月9日」最高速度23M/S，2026年XRay每天更新免费节点订阅链接">「12月9日」最高速度23M/S，2026年XRay每天更新免费节点订阅链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-4-winxray-windows.htm" title="「11月4日」最高速度21.4M/S，2025年XRay每天更新免费节点订阅链接">「11月4日」最高速度21.4M/S，2025年XRay每天更新免费节点订阅链接</a><hr /></li>
                         <li class="py-2"><a href="/free-nodes/2026-12-4-free-node-subscribe.htm" title="「12月4日」最高速度18.7M/S，2026年XRay每天更新免费节点订阅链接">「12月4日」最高速度18.7M/S，2026年XRay每天更新免费节点订阅链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/free-node-subscribe-links-2026-11-13.htm" title="「11月13日」最高速度19M/S，2026年XRay每天更新免费节点订阅链接">「11月13日」最高速度19M/S，2026年XRay每天更新免费节点订阅链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-20-free-subscribe-node.htm" title="「11月20日」最高速度18.6M/S，2026年XRay每天更新免费节点订阅链接">「11月20日」最高速度18.6M/S，2026年XRay每天更新免费节点订阅链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-12-16-free-node-subscribe.htm" title="「12月16日」最高速度20.3M/S，2026年XRay每天更新免费节点订阅链接">「12月16日」最高速度20.3M/S，2026年XRay每天更新免费节点订阅链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/free-winxray-node-2026-11-19.htm" title="「11月19日」最高速度20.1M/S，2026年XRay每天更新免费节点订阅链接">「11月19日」最高速度20.1M/S，2026年XRay每天更新免费节点订阅链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-4-winxray-windows.htm" title="「11月4日」最高速度21.4M/S，2025年XRay每天更新免费节点订阅链接">「11月4日」最高速度21.4M/S，2025年XRay每天更新免费节点订阅链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/free-high-speed-nodes-2026-11-21.htm" title="「11月21日」最高速度21M/S，2026年XRay每天更新免费节点订阅链接">「11月21日」最高速度21M/S，2026年XRay每天更新免费节点订阅链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-8-winxray-github.htm" title="「11月8日」最高速度20.3M/S，2026年XRay每天更新免费节点订阅链接">「11月8日」最高速度20.3M/S，2026年XRay每天更新免费节点订阅链接</a><hr /></li>
                     </ul>
     </div>
 </div>
@@ -384,7 +385,7 @@ ShadowRocket是一款深受技术用户青睐的多协议支持科学上网工�
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
                         <li class="py-2">
-                <h4><span class="badge" style="float: right;">13</span> <a href="/date/2026-12/" title="2026-12 归档">2026-12</a></h4>
+                <h4><span class="badge" style="float: right;">20</span> <a href="/date/2026-12/" title="2026-12 归档">2026-12</a></h4>
             </li>
                         <li class="py-2">
                 <h4><span class="badge" style="float: right;">25</span> <a href="/date/2026-11/" title="2026-11 归档">2026-11</a></h4>
